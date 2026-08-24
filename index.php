@@ -19,8 +19,8 @@
     </header>
     <main >
     <div class="caixa">
-        <!-- <a href="public/prato.php">Cadastrar Prato</a> -->
-       <!-- <a href="public/usuario.php">Cadastrar Usuario</a> -->
+      
+      <a href="public/usuario.php">Cadastrar Usuario</a> 
 
 
     </div>
